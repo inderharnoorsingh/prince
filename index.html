@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PathPilot - Career Guidance Platform</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f7fb;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(90deg, #4e73df, #1cc88a);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+section {
+  padding: 20px;
+  margin: 15px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+h2 {
+  color: #4e73df;
+}
+
+.card {
+  background: #eef2ff;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+button {
+  background: #4e73df;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2e59d9;
+}
+
+.quiz-option {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  background: #e2e6ff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #4e73df;
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>PathPilot</h1>
+  <p>Guiding Students Before Confusion Begins</p>
+</header>
+
+<section>
+<h2>1️⃣ Why Career Awareness Matters</h2>
+<p>Many students choose streams without understanding their interests and strengths.</p>
+<div class="card">🎓 Students feel confused about stream selection.</div>
+<div class="card">👨‍👩‍👧 Parents lack structured guidance tools.</div>
+<div class="card">📚 Teachers need better career resources.</div>
+<p>Early awareness reduces stress and improves confidence.</p>
+</section>
+
+<section>
+<h2>2️⃣ Explore Career Paths</h2>
+
+<div class="card">
+<b>Science Stream</b><br>
+Eligibility: Strong in Math & Science<br>
+Skills: Problem solving, curiosity<br>
+Path: PCM/PCB → Degree → Specialization
+</div>
+
+<div class="card">
+<b>Commerce Stream</b><br>
+Eligibility: Interest in business & finance<br>
+Skills: Analytical thinking<br>
+Path: Commerce → B.Com/BBA → MBA/CA
+</div>
+
+<div class="card">
+<b>Arts Stream</b><br>
+Eligibility: Interest in creativity & society<br>
+Skills: Communication, creativity<br>
+Path: Arts → BA → Specialization
+</div>
+
+</section>
+
+<section>
+<h2>3️⃣ Career Quiz</h2>
+<p>Answer these simple questions:</p>
+
+<p><b>Do you enjoy solving math problems?</b></p>
+<div class="quiz-option" onclick="answer('science')">Yes</div>
+<div class="quiz-option" onclick="answer('arts')">No</div>
+
+<p><b>Do you like creative activities?</b></p>
+<div class="quiz-option" onclick="answer('arts')">Yes</div>
+<div class="quiz-option" onclick="answer('science')">No</div>
+
+<p id="result"></p>
+</section>
+
+<section>
+<h2>4️⃣ AI Career Guide</h2>
+<p>Ask a common question:</p>
+<button onclick="guide('10')">What after Class 10?</button>
+<button onclick="guide('12')">What after Class 12?</button>
+<p id="guideResult"></p>
+</section>
+
+<section>
+<h2>5️⃣ Parent & Teacher Support</h2>
+<div class="card">✔ Encourage open discussions about interests.</div>
+<div class="card">✔ Avoid comparing children with others.</div>
+<div class="card">✔ Explore multiple career paths before deciding.</div>
+</section>
+
+<footer>
+  © 2026 PathPilot | Free Career Awareness Platform
+</footer>
+
+<script>
+function answer(stream) {
+  if(stream === 'science') {
+    document.getElementById("result").innerHTML =
+      "🔬 You may explore Science & Technology careers!";
+  } else {
+    document.getElementById("result").innerHTML =
+      "🎨 You may explore Arts & Creative careers!";
+  }
+}
+
+function guide(level) {
+  if(level === '10') {
+    document.getElementById("guideResult").innerHTML =
+      "After Class 10, explore Science, Commerce, or Arts based on your interests.";
+  } else {
+    document.getElementById("guideResult").innerHTML =
+      "After Class 12, consider degree programs aligned with your strengths.";
+  }
+}
+</script>
+
+</body>
+</html>
